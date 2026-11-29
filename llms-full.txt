@@ -80,6 +80,7 @@ Is what is natural justified?
 - [C11. Cows need to be milked](https://fortheanimals.biblioverse.org/arguments/cows-need-to-be-milked.html) (DIR): Only because they were made pregnant and bred for overproduction
 - [C12. If we don't eat them, animals will take over the planet](https://fortheanimals.biblioverse.org/arguments/if-we-dont-eat-them-animals-will-take-over-the-planet.html) (IND): Gets the cause backwards: there are so many because they're bred
 - [C13. I honor the animals I eat](https://fortheanimals.biblioverse.org/arguments/i-honor-the-animals-i-eat.html) (DIR): Gratitude lives in the one who eats and changes nothing for the one who is eaten; honoring an animal means respecting their interest in living
+- [C14. We'll never overcome anthropocentrism](https://fortheanimals.biblioverse.org/arguments/well-never-overcome-anthropocentrism.html) (DIR): Natural isn't inevitable or right: violence is natural too, and rules and institutions have reduced it enormously; the species boundary is largely learned, and reducing harm is worth it without demanding perfection.
 
 ## D. Tradition, culture and religion (Mixed part)
 
