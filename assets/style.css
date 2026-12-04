@@ -675,3 +675,6 @@ details.item summary:hover{background:#ffeb5b66}details.item[open]{background:#f
 .rodape .licenca{font-size:.8rem;opacity:.85;margin-top:10px}
 /* páginas de cada falácia e viés */
 .texto-erro .analogia{background:var(--areia);padding:12px 16px;border-radius:10px}.lista-erro{padding-left:18px}.lista-erro li{margin:7px 0}.mais-erro{font-size:.85em;white-space:nowrap}
+/* Sobre: o livro */
+.livro-box{display:flex;gap:24px;align-items:flex-start;margin:0 0 1em}.livro-box img{width:160px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);display:block}.livro-box>a{flex:none}.livro-dados{font:500 .85rem var(--mono,monospace);color:var(--suave,#666)}
+@media (max-width:600px){.livro-box{flex-direction:column}.livro-box img{width:150px}}
